@@ -133,7 +133,7 @@ The build stops with a clear message if the data contains a missing translation,
 
 ## License and contact
 
-All personal content in this repository (text, photo, CV) belongs to Ayşe Nur Kendirci and may not be reused without permission.
+The code is released under the [MIT License](LICENSE). Personal content in this repository (text, photo, CV) is not covered by it: it belongs to Ayşe Nur Kendirci and may not be reused without permission.
 
 [LinkedIn](https://www.linkedin.com/in/aysenurkendirci) · [GitHub](https://github.com/aysenurkendirci) · [Portfolio](https://aysenurkendirci.github.io/aysenur-portfolio/)
 
@@ -208,6 +208,6 @@ Veride eksik çeviri, telefon numarası, HTML veya şablon ifadesi, `https` olma
 
 ### Lisans ve iletişim
 
-Bu repodaki kişisel içerik (metinler, fotoğraf, CV) Ayşe Nur Kendirci'ye aittir; izinsiz kullanılamaz.
+Kod [MIT lisansıyla](LICENSE) paylaşılıyor. Bu repodaki kişisel içerik (metinler, fotoğraf, CV) lisansın kapsamında değildir; Ayşe Nur Kendirci'ye aittir ve izinsiz kullanılamaz.
 
 [LinkedIn](https://www.linkedin.com/in/aysenurkendirci) · [GitHub](https://github.com/aysenurkendirci) · [Portfolyo](https://aysenurkendirci.github.io/aysenur-portfolio/)
