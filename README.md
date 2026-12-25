@@ -19,7 +19,7 @@
 
 ## About
 
-This is the personal portfolio of Ayşe Nur Kendirci, a Software Engineering student at Doğuş University. It presents her internships at VakıfBank and İncehesap.com & Oksid Bilişim, her projects, tech stack and certificates, in Turkish and English.
+This is the personal portfolio of Ayşe Nur Kendirci, a Software Engineering student at Doğuş University. It presents her internships at VakıfBank and İncehesap.com & Oksid Bilişim, her projects, tech stack and activities, in Turkish and English.
 
 The site is built without a framework. One data file holds all the content, and a small Node script turns it into a single static page.
 
@@ -80,7 +80,7 @@ The build stops with a clear message if the data contains a missing translation,
 ├── src/
 │   ├── data.json            # all site content, in Turkish and English
 │   ├── template.html        # page shell (head, CSP, fonts, scripts)
-│   └── components/          # navbar, hero, about, skills, experience, projects, certificates, contact, footer
+│   └── components/          # navbar, hero, about, skills, experience, projects, activities, contact, footer
 ├── css/
 │   ├── base.css, navbar.css, hero.css, content.css   # original styles (unused rules commented out)
 │   ├── sections.css         # sections, palette, animations, page turn, cursor, mobile navbar
@@ -94,6 +94,7 @@ The build stops with a clear message if the data contains a missing translation,
 │   └── serve.js             # local preview server
 ├── tests/
 │   ├── validation.test.js   # validation, escaping and build output
+│   ├── serve.test.js        # the preview server exposes only site files
 │   └── site.test.js         # browser tests in real Chrome
 ├── images/                  # profile photo, CV (PDF), favicon
 ├── docs/                    # README images
@@ -143,7 +144,7 @@ The code is released under the [MIT License](LICENSE). Personal content in this 
 
 ### 🔗 Canlı site: [aysenurkendirci.github.io/aysenur-portfolio](https://aysenurkendirci.github.io/aysenur-portfolio/)
 
-Doğuş Üniversitesi Yazılım Mühendisliği öğrencisi Ayşe Nur Kendirci'nin kişisel portfolyo sitesi. Full-stack çalışıyor, ağırlığı backend tarafında. Sitede VakıfBank ile İncehesap.com & Oksid Bilişim stajları, projeleri, kullandığı teknolojiler ve sertifikaları Türkçe ve İngilizce olarak yer alıyor.
+Doğuş Üniversitesi Yazılım Mühendisliği öğrencisi Ayşe Nur Kendirci'nin kişisel portfolyo sitesi. Full-stack çalışıyor, ağırlığı backend tarafında. Sitede VakıfBank ile İncehesap.com & Oksid Bilişim stajları, projeleri, kullandığı teknolojiler ve katıldığı programlar Türkçe ve İngilizce olarak yer alıyor.
 
 Site framework kullanmadan yapıldı. Tüm içerik tek bir veri dosyasında duruyor; küçük bir Node scripti bunu tek bir statik sayfaya dönüştürüyor.
 

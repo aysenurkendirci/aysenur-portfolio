@@ -239,6 +239,29 @@ test('dil düğmesi tüm metinleri çevirir ve boş metin bırakmaz', async () =
     await page.close();
 });
 
+test('dil düğmesi sekme başlığını, ipuçlarını ve ekran okuyucu etiketlerini de çevirir', async () => {
+    const { page, errors } = await openPage({ lang: 'en' });
+    const read = () => page.evaluate(() => ({
+        title: document.title,
+        labels: [...document.querySelectorAll('[aria-label], [title]')]
+            .filter((e) => e.id !== 'langToggle')
+            .flatMap((e) => [e.getAttribute('aria-label'), e.getAttribute('title')])
+            .filter(Boolean).join(' | ').replaceAll('Ayşe Nur Kendirci', '')
+    }));
+    const en = await read();
+    assert.match(en.title, /Backend Developer/);
+    assert.doesNotMatch(en.labels, /[çğışöüÇĞİŞÖÜ]/, 'İngilizcede Türkçe etiket kaldı');
+    await page.click('#themeToggle');
+    assert.equal(await page.$eval('#themeToggle', (el) => el.getAttribute('aria-label')), 'Switch to dark theme');
+    await page.click('#langToggle');
+    const tr = await read();
+    assert.match(tr.title, /Backend Geliştirici/);
+    assert.match(tr.labels, /Koyu temaya geç/);
+    assert.doesNotMatch(tr.labels, /Switch|Menu\b|profile/, 'Türkçede İngilizce etiket kaldı');
+    assert.deepEqual(errors, []);
+    await page.close();
+});
+
 test('tema düğmesi çalışır ve tercih yeniden yüklemede yanıp sönmeden korunur', async () => {
     const { page, errors } = await openPage({ width: 1280 });
     assert.equal(await page.evaluate(() => document.body.className), 'dark-theme');
@@ -385,7 +408,7 @@ async function measureContrast(page, selectors) {
 
 const TEXT_SELECTORS = ['#navLinks a', '.brand', '.tool-label', '.sec-title', '.about-text p', '.status-pill span:not(.status-dot)', '.fact-row dd',
     '.stack-name', '.chip span', '.entry-role', '.entry-org', '.entry-date', '.entry-points li', '.tag',
-    '.work-title', '.work-category', '.work-desc', '.work-badge', '.work-link', '.cert-name', '.cert-issuer',
+    '.work-title', '.work-category', '.work-desc', '.work-badge', '.work-link', '.work-upcoming', '.flow-title', '.flow-name', '.flow-role', '.flow-now',
     '.contact-lead', '.contact-mail span', '.pill-btn:not(.pill-btn-accent) span', '.footer-row p', '.footer-row a'];
 
 test('ekrandaki gerçek metinlerin kontrastı iki temada da AA (4.5:1)', async () => {
@@ -401,6 +424,90 @@ test('ekrandaki gerçek metinlerin kontrastı iki temada da AA (4.5:1)', async (
             await page.close();
         }
     }
+});
+
+test('akan şerit: kendiliğinden akar, düğmeyle durur ve devam eder; hareketi azaltta sabit', async () => {
+    const x = (page) => page.$eval('.flow-track', (el) => new DOMMatrix(getComputedStyle(el).transform).m41);
+    const { page, errors } = await openPage({ width: 390, mobile: true });
+    await page.$eval('#flowToggle', (el) => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
+    await sleep(1200);
+    const a = await x(page);
+    await sleep(400);
+    assert.ok(await x(page) < a, 'şerit akmıyor');
+
+    // Kopya grup ilkiyle aynı genişlikte olmalı ki döngüde sıçrama olmasın
+    const widths = await page.$$eval('.flow-group', (g) => g.map((e) => Math.round(e.getBoundingClientRect().width)));
+    assert.equal(widths[0], widths[1]);
+
+    await page.tap('#flowToggle');
+    await sleep(100);
+    const stopped = await x(page);
+    await sleep(400);
+    assert.equal(await x(page), stopped, 'düğme şeridi durdurmuyor');
+    assert.equal(await page.$eval('#flowToggle', (el) => el.getAttribute('aria-pressed')), 'true');
+
+    await page.tap('#flowToggle');
+    await sleep(400);
+    assert.ok(await x(page) < stopped, 'şerit devam etmiyor');
+    assert.deepEqual(errors, []);
+    await page.close();
+
+    for (const width of [320, 1280]) {
+        const { page: still } = await openPage({ width, reducedMotion: true });
+        assert.equal(await still.$eval('.flow-track', (el) => getComputedStyle(el).animationName), 'none');
+        const cut = await still.$$eval('.flow-group:not([aria-hidden]) .flow-item', (els) => els.filter((e) => {
+            const w = e.closest('.flow-window').getBoundingClientRect();
+            return e.getBoundingClientRect().right > w.right + 1;
+        }).length);
+        assert.equal(cut, 0, `${width}px: hareketi azalt modunda kesilen öğe var`);
+        await still.close();
+    }
+});
+
+test('akan şerit parmakla iki yöne çekilir; şeridin üstünden sayfa dikey kayar', async () => {
+    const { page, errors } = await openPage({ width: 390, height: 844, mobile: true });
+    const cdp = await page.createCDPSession();
+    const x = () => page.$eval('.flow-track', (el) => new DOMMatrix(getComputedStyle(el).transform).m41);
+    const swipe = async (dx, dy) => {
+        const y = await page.$eval('.flow-window', (el) => { const r = el.getBoundingClientRect(); return r.top + r.height / 2; });
+        await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: 195, y }] });
+        for (let i = 1; i <= 8; i++) {
+            await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: 195 + (dx * i) / 8, y: y + (dy * i) / 8 }] });
+            await sleep(16);
+        }
+        await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+        await sleep(100);
+    };
+    await page.$eval('.flow-window', (el) => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
+    await sleep(1200);
+    // Kendi akışı ölçüme karışmasın
+    await page.tap('#flowToggle');
+    await sleep(100);
+
+    let before = await x();
+    await swipe(-120, 0);
+    const left = (await x()) - before;
+    assert.ok(left < -80 && left > -130, `sola çekilmedi: ${left}`);
+    before = await x();
+    await swipe(80, 0);
+    const right = (await x()) - before;
+    assert.ok(right > 45 && right < 90, `sağa çekilmedi: ${right}`);
+
+    // Çekme bitince duraklatma korunur, düğme akışı yeniden başlatır
+    before = await x();
+    await sleep(300);
+    assert.equal(await x(), before);
+    await page.tap('#flowToggle');
+    await sleep(400);
+    assert.ok(await x() < before, 'çektikten sonra şerit akmıyor');
+
+    const scrollBefore = await page.evaluate(() => window.scrollY);
+    await swipe(0, 120);
+    await sleep(300);
+    assert.ok(await page.evaluate(() => window.scrollY) < scrollBefore - 60, 'şeridin üstünden sayfa kaymıyor');
+    assert.equal(await page.evaluate(() => window.scrollX), 0);
+    assert.deepEqual(errors, []);
+    await page.close();
 });
 
 test('CV indirilebilir ve PDF olarak sunuluyor', async () => {

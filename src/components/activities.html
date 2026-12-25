@@ -1,0 +1,40 @@
+<section id="activities" class="flow" aria-labelledby="activities-title">
+    <div class="container">
+        <div class="flow-head rise">
+            <h2 id="activities-title" class="flow-title" data-en="Programs &amp; Communities" data-tr="Programlar ve Topluluklar">Programs &amp; Communities</h2>
+            <button type="button" class="flow-toggle" id="flowToggle" aria-pressed="false">
+                <i class="fa-solid fa-pause" aria-hidden="true"></i>
+                <span class="flow-hidden" data-en="Pause the moving list" data-tr="Akan listeyi durdur">Pause the moving list</span>
+            </button>
+        </div>
+        <div class="flow-window rise">
+            <div class="flow-track">
+                <ul class="flow-group">
+                    {{#each activities}}
+                    <li class="flow-item">
+                        <i class="{{icon}} flow-icon" aria-hidden="true"></i>
+                        <span class="flow-name" data-en="{{name.en}}" data-tr="{{name.tr}}">{{name.en}}</span>
+                        <span class="flow-role" data-en="{{role.en}}" data-tr="{{role.tr}}">{{role.en}}</span>
+                        {{#if active}}
+                        <span class="flow-now"><span class="flow-dot" aria-hidden="true"></span><span data-en="Now" data-tr="Şu an">Now</span></span>
+                        {{/if}}
+                    </li>
+                    {{/each}}
+                </ul>
+                <!-- Kesintisiz akış için aynı listenin kopyası; ekran okuyucular görmez -->
+                <ul class="flow-group" aria-hidden="true">
+                    {{#each activities}}
+                    <li class="flow-item">
+                        <i class="{{icon}} flow-icon" aria-hidden="true"></i>
+                        <span class="flow-name" data-en="{{name.en}}" data-tr="{{name.tr}}">{{name.en}}</span>
+                        <span class="flow-role" data-en="{{role.en}}" data-tr="{{role.tr}}">{{role.en}}</span>
+                        {{#if active}}
+                        <span class="flow-now"><span class="flow-dot" aria-hidden="true"></span><span data-en="Now" data-tr="Şu an">Now</span></span>
+                        {{/if}}
+                    </li>
+                    {{/each}}
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>

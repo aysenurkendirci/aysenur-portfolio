@@ -8,7 +8,9 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 const PORT = Number(process.env.PORT) || 5500;
-const BLOCKED = ['node_modules', '.git', 'src', 'scripts', 'tests'];
+// Yalnızca sitenin kendi dosyaları sunulur. İzin listesi, büyük/küçük harf
+// ayırmayan Windows'ta /.GIT/config gibi adreslerle engelin aşılmasını önler.
+const ALLOWED = ['index.html', 'css', 'js', 'images'];
 
 const MIME = {
     '.html': 'text/html; charset=utf-8',
@@ -38,7 +40,7 @@ http.createServer((req, res) => {
     const relative = path.relative(ROOT, filePath);
     const topLevel = relative.split(path.sep)[0];
 
-    if (relative.startsWith('..') || path.isAbsolute(relative) || BLOCKED.includes(topLevel)
+    if (relative.startsWith('..') || path.isAbsolute(relative) || !ALLOWED.includes(topLevel)
         || !fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {
         res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }).end('Not found');
         return;

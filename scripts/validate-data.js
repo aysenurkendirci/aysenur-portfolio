@@ -143,7 +143,8 @@ function validateData(data, rootDir) {
             if (checkArray(`${w}.items`, exp.items)) {
                 exp.items.forEach((it, j) => checkBilingual(`${w}.items[${j}]`, it));
             }
-            if (checkArray(`${w}.techList`, exp.techList)) {
+            // Teknik olmayan programlarda etiket listesi hiç yazılmaz
+            if (exp.techList !== undefined && checkArray(`${w}.techList`, exp.techList)) {
                 exp.techList.forEach((t, j) => checkText(`${w}.techList[${j}]`, t));
             }
         });
@@ -160,7 +161,13 @@ function validateData(data, rootDir) {
             checkBilingual(`${w}.category`, p.category);
             checkBilingual(`${w}.context`, p.context);
             checkBilingual(`${w}.description`, p.description);
-            checkLink(`${w}.github`, p.github);
+            // Henüz yayınlanmamış projede link verilmez, "Gelecek Proje" etiketi çıkar
+            if (p.upcoming === true) {
+                if (p.github !== undefined) fail(`${w}.github`, 'upcoming projede link olmamalı');
+            } else {
+                if (p.upcoming !== undefined) fail(`${w}.upcoming`, 'yalnızca true olabilir');
+                checkLink(`${w}.github`, p.github);
+            }
             checkIcon(`${w}.icon`, p.icon);
             if (typeof p.featured !== 'boolean') fail(`${w}.featured`, 'true veya false olmalı');
             if (checkArray(`${w}.tech`, p.tech)) {
@@ -169,11 +176,14 @@ function validateData(data, rootDir) {
         });
     }
 
-    // ---------- certificates ----------
-    if (checkArray('certificates', data.certificates)) {
-        data.certificates.forEach((c, i) => {
-            checkBilingual(`certificates[${i}].name`, c.name);
-            checkBilingual(`certificates[${i}].issuer`, c.issuer);
+    // ---------- activities ----------
+    if (checkArray('activities', data.activities)) {
+        data.activities.forEach((a, i) => {
+            const w = `activities[${i}]`;
+            checkBilingual(`${w}.name`, a.name);
+            checkBilingual(`${w}.role`, a.role);
+            checkIcon(`${w}.icon`, a.icon);
+            if (typeof a.active !== 'boolean') fail(`${w}.active`, 'true veya false olmalı');
         });
     }
 

@@ -249,7 +249,7 @@ function build() {
     const skillsHtml = compileComponent('skills', context);
     const experienceHtml = compileComponent('experience', context);
     const projectsHtml = compileComponent('projects', context);
-    const educationHtml = compileComponent('education', context);
+    const activitiesHtml = compileComponent('activities', context);
     const contactHtml = compileComponent('contact', context);
     const footerHtml = compileComponent('footer', context);
 
@@ -269,7 +269,7 @@ function build() {
     templateHtml = templateHtml.replace('{{SKILLS}}', skillsHtml);
     templateHtml = templateHtml.replace('{{EXPERIENCE}}', experienceHtml);
     templateHtml = templateHtml.replace('{{PROJECTS}}', projectsHtml);
-    templateHtml = templateHtml.replace('{{EDUCATION}}', educationHtml);
+    templateHtml = templateHtml.replace('{{ACTIVITIES}}', activitiesHtml);
     templateHtml = templateHtml.replace('{{CONTACT}}', contactHtml);
     templateHtml = templateHtml.replace('{{FOOTER}}', footerHtml);
 

@@ -1,11 +1,11 @@
 /* ==================================================
    SECTIONS — Hakkımda, Teknolojiler, Deneyim, Projeler,
-   Sertifikalar, İletişim, Footer.
+   Programlar ve Topluluklar şeridi, İletişim, Footer.
 
    Palet: navbar'daki kod satırının üçlüsü  const developer = "...";
    - Mor   #c084fc (anahtar kelime): etiket, kategori, rozet
    - Mavi  #60a5fa (değişken):       bağlantı, ikon, etkileşim
-   - Yeşil #34d399 (değer):          tarih, sertifika, CV butonu
+   - Yeşil #34d399 (değer):          tarih, CV butonu
    - Deneyim klipsleri hero kartıyla aynı pastel holografik tonda
    Sarı/altın kullanılmaz.
    Zemin #0a192f lacivert.
@@ -772,6 +772,18 @@ html.js .work[data-tilt].is-in:hover {
     transition: border-color 200ms ease-out, background-color 200ms ease-out, color 200ms ease-out;
 }
 
+/* Henüz yayınlanmamış projeler: bağlantı yerine "Gelecek Proje" etiketi */
+.work-upcoming {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 0;
+    color: var(--s-faint);
+    font-size: 13px;
+    font-weight: 600;
+}
+
 .work-link:hover {
     border-color: var(--s-line-strong);
     background: var(--s-blue-soft);
@@ -795,53 +807,198 @@ html.js .work[data-tilt].is-in:hover {
     transform: rotate(-8deg) scale(1.08);
 }
 
-/* ---------- Sertifikalar: tek satırlık liste (ikon | ad | veren) ---------- */
+/* ---------- Programlar ve Topluluklar: kendiliğinden akan ince şerit ---------- */
 
-.cert-list {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 40px;
+.flow {
+    padding: 56px 0 8px;
+}
+
+.flow-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.flow-title {
     margin: 0;
-    padding: 6px 28px;
+    color: var(--s-ink);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.flow-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid var(--s-line);
+    border-radius: 50%;
+    background: transparent;
+    color: var(--s-faint);
+    font-size: 11px;
+    cursor: pointer;
+    transition: color 200ms ease-out, border-color 200ms ease-out;
+}
+
+.flow-toggle:hover {
+    border-color: var(--s-line-strong);
+    color: var(--s-blue);
+}
+
+.flow-toggle:focus-visible {
+    outline: 2px solid var(--s-blue);
+    outline-offset: 3px;
+}
+
+.flow-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.flow-window {
+    overflow: hidden;
+    touch-action: pan-y;
+    user-select: none;
+    -webkit-user-select: none;
+    cursor: grab;
+    border-block: 1px solid var(--s-line);
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+}
+
+.flow-track {
+    display: flex;
+    width: max-content;
+    animation: flow-slide 48s linear infinite;
+}
+
+.flow-group {
+    display: flex;
+    flex: none;
+    gap: 44px;
+    margin: 0;
+    padding: 16px 44px 16px 0;
     list-style: none;
 }
 
-.cert {
-    display: grid;
-    grid-template-columns: 20px 1fr auto;
-    gap: 14px;
+.flow-item {
+    display: flex;
     align-items: center;
-    padding: 16px 0;
-    border-bottom: 1px solid var(--s-line);
-}
-
-.cert:nth-last-child(-n + 2) {
-    border-bottom: 0;
-}
-
-.cert-icon {
-    color: var(--s-green);
-    font-size: 16px;
-    transition: transform 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
-}
-
-.cert:hover .cert-icon {
-    transform: rotate(-14deg) scale(1.15);
-}
-
-.cert-name {
-    color: var(--s-ink);
+    gap: 10px;
     font-size: 14.5px;
-    font-weight: 600;
-    line-height: 1.4;
+    white-space: nowrap;
 }
 
-.cert-issuer {
+.flow-icon {
+    color: var(--s-purple);
+    font-size: 15px;
+}
+
+.flow-item:nth-child(3n + 2) .flow-icon {
+    color: var(--s-blue);
+}
+
+.flow-item:nth-child(3n) .flow-icon {
+    color: var(--s-green);
+}
+
+.flow-name {
+    color: var(--s-ink);
+    font-weight: 600;
+}
+
+.flow-role {
     color: var(--s-faint);
     font-size: 13px;
-    font-weight: 500;
-    text-align: right;
-    white-space: nowrap;
+}
+
+.flow-now {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--s-green);
+    font-size: 12.5px;
+    font-weight: 600;
+}
+
+.flow-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+    animation: flow-pulse 2s ease-in-out infinite;
+}
+
+.flow-window.is-dragging {
+    cursor: grabbing;
+}
+
+.flow-window.is-dragging .flow-track,
+.flow.is-paused .flow-track,
+.flow.is-paused .flow-dot {
+    animation-play-state: paused;
+}
+
+@media (hover: hover) {
+    .flow-window:hover .flow-track {
+        animation-play-state: paused;
+    }
+}
+
+@media (pointer: coarse) {
+    .flow-toggle {
+        width: 44px;
+        height: 44px;
+    }
+}
+
+@keyframes flow-slide {
+    to { transform: translateX(-50%); }
+}
+
+@keyframes flow-pulse {
+    50% { opacity: 0.35; }
+}
+
+/* Hareketi azalt: şerit durur, öğeler alt alta sarar, kopya gizlenir */
+@media (prefers-reduced-motion: reduce) {
+    .flow-window {
+        -webkit-mask-image: none;
+        mask-image: none;
+    }
+
+    .flow-track {
+        width: auto;
+        animation: none;
+    }
+
+    .flow-dot {
+        animation: none;
+    }
+
+    .flow-group {
+        flex: 1;
+        flex-wrap: wrap;
+        gap: 14px 32px;
+        padding-right: 0;
+    }
+
+    .flow-item {
+        flex-wrap: wrap;
+        white-space: normal;
+    }
+
+    .flow-group[aria-hidden="true"],
+    .flow-toggle {
+        display: none;
+    }
 }
 
 /* ---------- İletişim: dönen ışıklı kenar, yatay düzen ---------- */
@@ -1149,8 +1306,7 @@ html.js .thread-entry.is-in:hover .clip {
     .glow-card:hover,
     .chip,
     .pill-btn,
-    .work-icon,
-    .cert-icon {
+    .work-icon {
         transform: none;
         transition: none;
     }
@@ -1452,14 +1608,6 @@ body.light-theme .tool-chip:hover {
     .work-grid {
         grid-template-columns: 1fr;
     }
-
-    .cert-list {
-        grid-template-columns: 1fr;
-    }
-
-    .cert:nth-last-child(2) {
-        border-bottom: 1px solid var(--s-line);
-    }
 }
 
 @media (max-width: 560px) {
@@ -1469,8 +1617,7 @@ body.light-theme .tool-chip:hover {
     }
 
     .fact-panel,
-    .stack-panel,
-    .cert-list {
+    .stack-panel {
         padding-left: 18px;
         padding-right: 18px;
     }
@@ -1503,15 +1650,6 @@ body.light-theme .tool-chip:hover {
         left: -34px;
         width: 16px;
         height: 24px;
-    }
-
-    .cert {
-        grid-template-columns: 20px 1fr;
-    }
-
-    .cert-issuer {
-        grid-column: 2;
-        text-align: left;
     }
 
     .chip::after {

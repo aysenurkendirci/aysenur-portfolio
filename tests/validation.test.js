@@ -43,6 +43,13 @@ test('güvensiz linkler reddedilir', () => {
     }
 });
 
+test('gelecek projede link olmaz, yayınlanmış projede link zorunludur', () => {
+    const at = (p, w) => p.some((x) => x.startsWith(w));
+    assert.ok(at(problemsAfter((d) => { delete d.projects[0].github; }), 'projects[0].github'));
+    assert.ok(at(problemsAfter((d) => { d.projects[0].upcoming = true; }), 'projects[0].github'));
+    assert.deepEqual(problemsAfter((d) => { d.projects[0].upcoming = true; delete d.projects[0].github; }), []);
+});
+
 test('eksik çeviri yakalanır', () => {
     const problems = problemsAfter((d) => { d.experiences[0].title.tr = ''; });
     assert.ok(problems.some((p) => p.startsWith('experiences[0].title')));

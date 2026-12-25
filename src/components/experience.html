@@ -22,11 +22,13 @@
                             <li data-en="{{en}}" data-tr="{{tr}}">{{en}}</li>
                             {{/each}}
                         </ul>
-                        <ul class="tag-list" aria-label="Technologies">
+                        {{#if techList}}
+                        <ul class="tag-list" aria-label="Teknolojiler" data-label-en="Technologies" data-label-tr="Teknolojiler">
                             {{#each techList}}
                             <li class="tag">{{this}}</li>
                             {{/each}}
                         </ul>
+                        {{/if}}
                     </div>
                 </article>
             </li>

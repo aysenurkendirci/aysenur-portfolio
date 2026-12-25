@@ -10,8 +10,8 @@
       "tr": "Ölçeklenebilir backend sistemleri ve native mobil uygulamalar geliştirmek için her gün yeni bir şeyler öğreniyor ve kendimi geliştiriyorum."
     },
     "description": {
-      "en": "I design and build REST APIs, backend services, and iOS applications. My focus isn't just on writing code, but on improving my engineering skills every single day. I prioritize clean code, maintainable architecture, and solving real-world problems efficiently.",
-      "tr": "REST API'ler, backend servisleri ve iOS uygulamaları tasarlayıp geliştiriyorum. Sadece kod yazmakla kalmıyor, her yeni günde mühendislik becerilerimi bir adım öteye taşımak için aralıksız çalışıyorum. Odak noktam her zaman temiz kod, sürdürülebilir mimari ve gerçek dünya problemlerine yenilikçi çözümler üretmek."
+      "en": "I build REST APIs and backend services with C# and .NET. I have worked on projects in banking, warehouse management and online exam security, from database design to frontend integration. My priorities are readable code, maintainable architecture and reliable data handling.",
+      "tr": "C# ve .NET ile REST API’ler ve backend servisleri geliştiriyorum. Bankacılık, depo yönetimi ve çevrim içi sınav güvenliği alanlarındaki projelerde veritabanı tasarımından arayüz entegrasyonuna kadar görev aldım. Okunabilir kod, sürdürülebilir mimari ve güvenilir veri yönetimi önceliklerimdir."
     },
     "email": "aysenurkendirciss@gmail.com",
     "linkedin": "https://www.linkedin.com/in/aysenurkendirci",
@@ -47,16 +47,16 @@
   },
   "aboutTexts": [
     {
-      "tr": "Doğuş Üniversitesi'nde Yazılım Mühendisliği okuyorum ve 2027'de mezun olacağım. Full-stack geliştirme yapıyorum, ağırlığım ise backend tarafında; ilk yıldan beri öğrendiklerimi stajlarda ve gerçek projelerde uygulamaya çalışıyorum.",
-      "en": "I study Software Engineering at Doğuş University and will graduate in 2027. I work full-stack, with a stronger focus on the backend, and since my first year I have been putting what I learn into practice through internships and real projects."
+      "en": "I study Software Engineering at Doğuş University and will graduate in 2027. I work full-stack with a focus on the backend, and since my first year I have applied what I learn in internships and team projects.",
+      "tr": "Doğuş Üniversitesi’nde Yazılım Mühendisliği okuyorum ve 2027’de mezun olacağım. Backend ağırlıklı full-stack geliştirme yapıyorum. İlk yıldan bu yana öğrendiklerimi stajlarda ve ekip projelerinde uyguluyorum."
     },
     {
-      "tr": "VakıfBank'taki backend stajımda FinGen'i kendi fikrim olarak başlattım: .NET 8 Web API, Angular ve Oracle PL/SQL ile hesap, kart ve para transferi akışlarını içeren bir bankacılık prototipi. İncehesap.com & Oksid Bilişim'de uzun süredir kullanılan bir depo yönetim sisteminin backend'ine katkı verdim ve bir eğitim platformu için puanlama ve lig sistemi geliştirdim.",
-      "en": "During my backend internship at VakıfBank, I started FinGen as my own idea: a banking prototype with account, card and money transfer flows, built with a .NET 8 Web API, Angular and Oracle PL/SQL. At İncehesap.com & Oksid Bilişim, I contributed to the backend of a long-running warehouse management system and built a scoring and league system for a learning platform."
+      "en": "During my backend internship at VakıfBank, I initiated FinGen, a banking prototype. I built the internship version with .NET 8, Angular and Oracle PL/SQL, and continued the project on .NET 10 and SQL Server afterwards. At İncehesap.com & Oksid Bilişim, I contributed to the backend of a warehouse management system and developed a scoring and league system for a learning platform.",
+      "tr": "VakıfBank’taki backend stajımda FinGen adlı bankacılık prototipini kendi girişimimle başlattım. Staj sürümünü .NET 8, Angular ve Oracle PL/SQL ile geliştirdim; stajdan sonra projeyi .NET 10 ve SQL Server üzerinde sürdürdüm. İncehesap.com & Oksid Bilişim’de bir depo yönetim sisteminin backend’ine katkı sağladım ve bir eğitim platformu için puanlama ve lig sistemi geliştirdim."
     },
     {
-      "tr": "Daha önce Swift ile iOS uygulamaları geliştirdim, bu yüzden bir API yazarken onu kullanacak ekranı da düşünüyorum. GDG On Campus Doğuş'ta mobil ekibin teknik liderliğini yaptım. Şu anda backend ağırlıklı, full-stack bir rolde uzun dönemli staj fırsatı arıyorum.",
-      "en": "I have also built iOS apps with Swift, so when I write an API I think about the screen that will use it. I led the mobile team at GDG On Campus Doğuş as its technical lead. Right now I am looking for a long-term internship in a full-stack role with a focus on the backend."
+      "en": "Having also built iOS apps with Swift, I keep the needs of the client side in mind when I design an API. I led the mobile team at GDG On Campus Doğuş as technical lead. I am looking for a long-term internship in a full-stack role with a focus on the backend.",
+      "tr": "Swift ile iOS uygulamaları da geliştirdiğim için API tasarlarken istemci tarafının ihtiyaçlarını göz önünde bulunduruyorum. GDG On Campus Doğuş’ta mobil ekibe teknik liderlik yaptım. Backend ağırlıklı bir full-stack rolde uzun dönemli staj arıyorum."
     }
   ],
   "techCategories": [
@@ -71,8 +71,8 @@
           "icon": "devicon-csharp-plain colored",
           "iconText": "",
           "tooltip": {
-            "en": "Primary language for backend services and APIs.",
-            "tr": "Backend servisleri ve API geliştirmede kullandığım ana dil."
+            "en": "My main language for backend development",
+            "tr": "Backend geliştirmede ana programlama dilim"
           }
         },
         {
@@ -80,8 +80,8 @@
           "icon": "devicon-dotnetcore-plain colored",
           "iconText": "",
           "tooltip": {
-            "en": "Web API and MVC applications on .NET 8 and .NET 9.",
-            "tr": ".NET 8 ve .NET 9 ile Web API ve MVC uygulamaları."
+            "en": "Building Web APIs and MVC applications",
+            "tr": "Web API ve MVC uygulamaları geliştirme"
           }
         },
         {
@@ -89,8 +89,8 @@
           "icon": "fa-solid fa-database",
           "iconText": "",
           "tooltip": {
-            "en": "ORM used for data access in layered ASP.NET Core projects.",
-            "tr": "Katmanlı ASP.NET Core projelerinde veri erişimi için kullanılan ORM."
+            "en": "Data access and migrations with an ORM",
+            "tr": "ORM ile veri erişimi ve migration yönetimi"
           }
         },
         {
@@ -98,116 +98,26 @@
           "icon": "fa-solid fa-bolt",
           "iconText": "",
           "tooltip": {
-            "en": "Lightweight micro-ORM used to call Oracle stored procedures.",
-            "tr": "Oracle stored procedure’lerini çağırmak için kullanılan hafif micro-ORM."
+            "en": "Fast data access with SQL queries and stored procedures",
+            "tr": "SQL sorguları ve stored procedure’lerle hızlı veri erişimi"
           }
         },
         {
-          "name": "REST APIs",
-          "icon": "fa-solid fa-gears",
+          "name": "Java / Spring Boot",
+          "icon": "devicon-spring-plain colored",
           "iconText": "",
           "tooltip": {
-            "en": "Designing and documenting RESTful endpoints with Swagger and Postman.",
-            "tr": "Swagger ve Postman ile RESTful endpoint tasarımı ve dokümantasyonu."
+            "en": "Building REST APIs with a layered architecture",
+            "tr": "Katmanlı mimaride REST API geliştirme"
           }
         },
         {
-          "name": "JWT",
-          "icon": "fa-solid fa-key",
+          "name": "Python",
+          "icon": "devicon-python-plain colored",
           "iconText": "",
           "tooltip": {
-            "en": "Token-based authentication and role-based authorization.",
-            "tr": "Token tabanlı kimlik doğrulama ve rol tabanlı yetkilendirme."
-          }
-        }
-      ],
-      "catIcon": "fa-solid fa-server"
-    },
-    {
-      "title": {
-        "en": "Databases & Practices",
-        "tr": "Veritabanı ve Yaklaşımlar"
-      },
-      "items": [
-        {
-          "name": "SQL Server",
-          "icon": "devicon-microsoftsqlserver-plain colored",
-          "iconText": "",
-          "tooltip": {
-            "en": "Relational database used with EF Core in team projects.",
-            "tr": "Ekip projelerinde EF Core ile kullandığım ilişkisel veritabanı."
-          }
-        },
-        {
-          "name": "Oracle (PL/SQL)",
-          "icon": "fa-solid fa-database",
-          "iconText": "",
-          "tooltip": {
-            "en": "Stored procedures, packages and transaction management.",
-            "tr": "Stored procedure, package ve transaction yönetimi."
-          }
-        },
-        {
-          "name": "Clean Architecture",
-          "icon": "fa-solid fa-layer-group",
-          "iconText": "",
-          "tooltip": {
-            "en": "Separating domain, application and infrastructure layers.",
-            "tr": "Domain, uygulama ve altyapı katmanlarını birbirinden ayırma."
-          }
-        },
-        {
-          "name": "Repository Pattern",
-          "icon": "fa-solid fa-diagram-project",
-          "iconText": "",
-          "tooltip": {
-            "en": "Abstracting data access behind testable interfaces.",
-            "tr": "Veri erişimini test edilebilir arayüzlerin arkasında soyutlama."
-          }
-        },
-        {
-          "name": "Git / GitHub",
-          "icon": "devicon-git-plain colored",
-          "iconText": "",
-          "tooltip": {
-            "en": "Version control and team collaboration workflows.",
-            "tr": "Versiyon kontrolü ve ekip içi iş birliği süreçleri."
-          }
-        },
-        {
-          "name": "Agile / Scrum",
-          "icon": "fa-solid fa-arrows-spin",
-          "iconText": "",
-          "tooltip": {
-            "en": "Working in sprint-based development teams.",
-            "tr": "Sprint tabanlı geliştirme ekiplerinde çalışma."
-          }
-        }
-      ],
-      "catIcon": "fa-solid fa-database"
-    },
-    {
-      "title": {
-        "en": "Additional",
-        "tr": "Diğer Teknolojiler"
-      },
-      "items": [
-        {
-          "name": "Angular",
-          "icon": "devicon-angularjs-plain colored",
-          "iconText": "",
-          "tooltip": {
-            "en": "Frontend screens for the FinGen banking prototype.",
-            "tr": "FinGen bankacılık prototipinin arayüz ekranları."
-          }
-        },
-        {
-          "name": "JavaScript",
-          "icon": "devicon-javascript-plain colored",
-          "iconText": "",
-          "tooltip": {
-            "en": "Client-side interactivity for web applications.",
-            "tr": "Web uygulamalarında istemci tarafı etkileşimler."
+            "en": "Building an API security testing tool",
+            "tr": "API güvenlik testi aracı geliştirme"
           }
         },
         {
@@ -215,26 +125,80 @@
           "icon": "devicon-laravel-plain colored",
           "iconText": "",
           "tooltip": {
-            "en": "Gamification features for a Laravel-based LMS.",
-            "tr": "Laravel tabanlı bir LMS için oyunlaştırma özellikleri."
+            "en": "Scoring and league system for a learning platform",
+            "tr": "Eğitim platformu için puanlama ve lig sistemi"
           }
         },
         {
-          "name": "Java",
-          "icon": "devicon-java-plain colored",
+          "name": "REST APIs",
+          "icon": "fa-solid fa-gears",
           "iconText": "",
           "tooltip": {
-            "en": "Object-oriented programming fundamentals.",
-            "tr": "Nesne yönelimli programlama temelleri."
+            "en": "API design, Swagger documentation and Postman testing",
+            "tr": "API tasarımı, Swagger ile dokümantasyon, Postman ile test"
           }
         },
         {
-          "name": "Swift / SwiftUI",
-          "icon": "devicon-swift-plain colored",
+          "name": "JWT",
+          "icon": "fa-solid fa-key",
           "iconText": "",
           "tooltip": {
-            "en": "Native iOS apps with UIKit, SwiftUI and MVVM.",
-            "tr": "UIKit, SwiftUI ve MVVM ile native iOS uygulamaları."
+            "en": "Authentication and role-based authorization",
+            "tr": "Kimlik doğrulama ve rol tabanlı yetkilendirme"
+          }
+        },
+        {
+          "name": "RabbitMQ",
+          "icon": "devicon-rabbitmq-original colored",
+          "iconText": "",
+          "tooltip": {
+            "en": "Event-driven, asynchronous messaging",
+            "tr": "Olay tabanlı, asenkron mesajlaşma"
+          }
+        }
+      ],
+      "catIcon": "fa-solid fa-server"
+    },
+    {
+      "title": {
+        "en": "Databases",
+        "tr": "Veritabanı"
+      },
+      "items": [
+        {
+          "name": "SQL Server",
+          "icon": "devicon-microsoftsqlserver-plain colored",
+          "iconText": "",
+          "tooltip": {
+            "en": "Relational modeling, queries and transaction management",
+            "tr": "İlişkisel veri modeli, sorgu ve transaction yönetimi"
+          }
+        },
+        {
+          "name": "PostgreSQL",
+          "icon": "devicon-postgresql-plain colored",
+          "iconText": "",
+          "tooltip": {
+            "en": "Relational modeling and versioned schema changes",
+            "tr": "İlişkisel veri modeli ve sürümlü şema değişiklikleri"
+          }
+        },
+        {
+          "name": "Oracle (PL/SQL)",
+          "icon": "fa-solid fa-database",
+          "iconText": "",
+          "tooltip": {
+            "en": "Developing stored procedures and packages",
+            "tr": "Stored procedure ve package geliştirme"
+          }
+        },
+        {
+          "name": "Redis",
+          "icon": "devicon-redis-plain colored",
+          "iconText": "",
+          "tooltip": {
+            "en": "Shared counters for API rate limiting (Valkey)",
+            "tr": "API isteklerini sınırlamak için ortak sayaçlar (Valkey)"
           }
         },
         {
@@ -242,12 +206,120 @@
           "icon": "devicon-firebase-plain colored",
           "iconText": "",
           "tooltip": {
-            "en": "Authentication, Firestore and Remote Config.",
-            "tr": "Authentication, Firestore ve Remote Config."
+            "en": "Authentication, cloud database and remote configuration",
+            "tr": "Kullanıcı girişi, bulut veritabanı ve uzaktan yapılandırma"
+          }
+        }
+      ],
+      "catIcon": "fa-solid fa-database"
+    },
+    {
+      "title": {
+        "en": "Frontend & Mobile",
+        "tr": "Frontend ve Mobil"
+      },
+      "items": [
+        {
+          "name": "Angular",
+          "icon": "devicon-angularjs-plain colored",
+          "iconText": "",
+          "tooltip": {
+            "en": "Web interface for a banking application",
+            "tr": "Bankacılık uygulaması için web arayüzü"
+          }
+        },
+        {
+          "name": "React",
+          "icon": "devicon-react-original colored",
+          "iconText": "",
+          "tooltip": {
+            "en": "Web interface for exam and admin screens",
+            "tr": "Sınav ve yönetim ekranları için web arayüzü"
+          }
+        },
+        {
+          "name": "Swift / SwiftUI",
+          "icon": "devicon-swift-plain colored",
+          "iconText": "",
+          "tooltip": {
+            "en": "Building iOS apps with the MVVM architecture",
+            "tr": "MVVM mimarisiyle iOS uygulamaları geliştirme"
           }
         }
       ],
       "catIcon": "fa-solid fa-layer-group"
+    },
+    {
+      "title": {
+        "en": "Architecture & Tools",
+        "tr": "Mimari ve Araçlar"
+      },
+      "items": [
+        {
+          "name": "Clean Architecture",
+          "icon": "fa-solid fa-layer-group",
+          "iconText": "",
+          "tooltip": {
+            "en": "Layers that keep business rules independent of infrastructure",
+            "tr": "İş kurallarını altyapıdan bağımsız tutan katmanlı yapı"
+          }
+        },
+        {
+          "name": "Repository Pattern",
+          "icon": "fa-solid fa-diagram-project",
+          "iconText": "",
+          "tooltip": {
+            "en": "Separating data access from business logic",
+            "tr": "Veri erişimini iş mantığından ayırma"
+          }
+        },
+        {
+          "name": "xUnit",
+          "icon": "fa-solid fa-vial",
+          "iconText": "",
+          "tooltip": {
+            "en": "Unit and integration tests in .NET projects",
+            "tr": ".NET projelerinde birim ve entegrasyon testleri"
+          }
+        },
+        {
+          "name": "Docker",
+          "icon": "devicon-docker-plain colored",
+          "iconText": "",
+          "tooltip": {
+            "en": "Running applications and services in containers",
+            "tr": "Uygulama ve servisleri konteynerlerle çalıştırma"
+          }
+        },
+        {
+          "name": "GitHub Actions",
+          "icon": "devicon-githubactions-plain colored",
+          "iconText": "",
+          "tooltip": {
+            "en": "Automated builds and tests on every change",
+            "tr": "Her değişiklikte otomatik derleme ve test"
+          }
+        },
+        {
+          "name": "Git / GitHub",
+          "icon": "devicon-git-plain colored",
+          "iconText": "",
+          "tooltip": {
+            "en": "Version control, pull requests and code review",
+            "tr": "Sürüm kontrolü, pull request ve kod inceleme"
+          }
+        },
+        {
+          "name": "Agile / Scrum",
+          "icon": "fa-solid fa-arrows-spin",
+          "iconText": "",
+          "tooltip": {
+            "en": "Sprint-based teamwork",
+            "tr": "Sprint planlı ekip çalışması"
+          }
+        }
+      ],
+      "catIcon": "fa-solid fa-diagram-project"
     }
   ],
   "experiences": [
@@ -380,6 +452,32 @@
     },
     {
       "category": {
+        "en": "Internship",
+        "tr": "Staj"
+      },
+      "date": {
+        "en": "Dec 2023",
+        "tr": "Aralık 2023"
+      },
+      "title": {
+        "en": "DenizAşırı Online Internship Program",
+        "tr": "DenizAşırı Online Staj Programı"
+      },
+      "company": "DenizBank",
+      "description": {
+        "en": "Completed DenizBank’s one-month online internship program for university students.",
+        "tr": "DenizBank’ın üniversite öğrencilerine yönelik bir aylık çevrim içi staj programını tamamladım."
+      },
+      "items": [
+        {
+          "en": "Took online training in banking and personal development through Deniz Akademi.",
+          "tr": "Deniz Akademi üzerinden bankacılık ve kişisel gelişim alanlarında çevrim içi eğitimler aldım."
+        }
+      ],
+      "icon": "fa-solid fa-laptop"
+    },
+    {
+      "category": {
         "en": "Leadership",
         "tr": "Liderlik"
       },
@@ -402,8 +500,8 @@
           "tr": "Kulüp uygulamasının mobil mimarisini kurdum."
         },
         {
-          "en": "Connected club members with speaking opportunities through networking.",
-          "tr": "Kurduğum bağlantılar aracılığıyla kulüp üyelerine konuşmacılık fırsatları sağladım."
+          "en": "Connected club members with speaking opportunities at events.",
+          "tr": "Kulüp üyelerinin etkinliklerde konuşmacı olarak yer almasına aracılık ettim."
         },
         {
           "en": "Coordinated the annual year-end GDG Talk.",
@@ -421,28 +519,110 @@
     {
       "title": "FinGen",
       "category": {
-        "en": "Banking App Prototype",
-        "tr": "Bankacılık Uygulaması Prototipi"
+        "en": "Retail Banking Prototype",
+        "tr": "Bireysel Bankacılık Prototipi"
       },
       "description": {
-        "en": "A self-initiated banking prototype for young users, covering authentication, accounts, cards and fund transfers. Built with a .NET 8 Web API, Angular and an Oracle PL/SQL layer accessed through Dapper, secured with JWT and structured with Clean Architecture.",
-        "tr": "Gençlere yönelik, kimlik doğrulama, hesap, kart ve para transferi işlemlerini kapsayan, kendi girişimimle geliştirdiğim bir bankacılık prototipi. .NET 8 Web API, Angular ve Dapper ile erişilen Oracle PL/SQL katmanıyla geliştirildi; JWT ile güvence altına alındı ve Clean Architecture ile yapılandırıldı."
+        "en": "A retail banking prototype with a built-in personal finance planner. I initiated it during my VakıfBank internship and have continued to develop it since. Money movements are recorded in a double-entry ledger, idempotent transfers prevent duplicate payments, and unusual transactions are screened through RabbitMQ. It is structured with Clean Architecture and its security was reviewed against OWASP ASVS.",
+        "tr": "Kişisel finans planlayıcısı içeren bir bireysel bankacılık prototipi. VakıfBank stajımda başlattığım projeyi staj sonrasında geliştirmeyi sürdürdüm. Para hareketleri çift taraflı muhasebe kaydıyla işleniyor, idempotent transferler mükerrer gönderimi önlüyor, olağan dışı işlemler RabbitMQ üzerinden denetleniyor. Clean Architecture ile yapılandırıldı ve güvenliği OWASP ASVS’ye göre değerlendirildi."
       },
       "tech": [
-        ".NET 8 Web API",
+        ".NET 10",
         "Angular",
-        "Oracle PL/SQL",
+        "SQL Server",
         "Dapper",
-        "JWT",
+        "RabbitMQ",
+        "Redis",
+        "MediatR",
         "Clean Architecture"
       ],
-      "github": "https://github.com/aysenurkendirci/Internship_Bank_Project",
+      "github": "https://github.com/aysenurkendirci/Fingen-Bank-Prototype",
       "context": {
-        "en": "VakıfBank Internship",
-        "tr": "VakıfBank Stajı"
+        "en": "Personal Project",
+        "tr": "Kişisel Proje"
       },
       "featured": true,
       "icon": "fa-solid fa-building-columns"
+    },
+    {
+      "title": "Radde",
+      "category": {
+        "en": "REST API Authorization Testing Tool",
+        "tr": "REST API Yetki Testi Aracı"
+      },
+      "description": {
+        "en": "A security testing tool that automatically detects authorization flaws in REST APIs. It checks not only who can access a resource, but also at which stage of the workflow, covering the BOLA and BFLA risks in the OWASP API Security Top 10. In a two-person team, I developed finding classification and risk scoring, false-positive management, JSON reporting and the pass/fail rules of the CI security gate, and ran the evaluation against the Hadrian tool.",
+        "tr": "REST API’lerdeki yetki açıklarını otomatik tespit eden bir güvenlik testi aracı. Bir kaynağa kimin erişebildiğinin yanı sıra, iş akışının hangi aşamasında erişebildiğini de denetler; OWASP API Security Top 10’daki BOLA ve BFLA risklerini kapsar. İki kişilik ekipte bulgu sınıflandırma ve risk seviyesini, yanlış alarm yönetimini, JSON raporlamayı ve CI güvenlik kapısının karar kurallarını geliştirdim; aracı Hadrian ile karşılaştıran deneyi yürüttüm."
+      },
+      "tech": [
+        "Python",
+        "FastAPI",
+        "OpenAPI",
+        "pytest",
+        "React",
+        "Docker",
+        "GitHub Actions"
+      ],
+      "upcoming": true,
+      "context": {
+        "en": "Team Project",
+        "tr": "Ekip Projesi"
+      },
+      "featured": true,
+      "icon": "fa-solid fa-user-lock"
+    },
+    {
+      "title": "AI-Guard",
+      "category": {
+        "en": "Online Exam Proctoring Platform",
+        "tr": "Çevrim İçi Sınav Güvenliği Platformu"
+      },
+      "description": {
+        "en": "A zero-trust platform for online exams that combines camera, audio, browser, device and network signals into an explainable risk score and leaves the final decision to a human reviewer. I developed the database model, the risk scoring engine, the reviewer API and the data protection features, and contributed to the React interface and load testing.",
+        "tr": "Çevrim içi sınavlarda kamera, ses, tarayıcı, cihaz ve ağ sinyallerini açıklanabilir bir risk skorunda birleştiren, nihai kararı değerlendiriciye bırakan sıfır güven mimarili bir platform. Veritabanı modelini, risk skoru motorunu, değerlendirici API’sini ve veri koruma özelliklerini geliştirdim; React arayüzüne ve yük testlerine katkı sağladım."
+      },
+      "tech": [
+        "ASP.NET Core (.NET 8)",
+        "EF Core",
+        "PostgreSQL",
+        "SignalR",
+        "React",
+        "Python",
+        "Docker"
+      ],
+      "github": "https://github.com/aysenurkendirci/ai-guard",
+      "context": {
+        "en": "Team Project",
+        "tr": "Ekip Projesi"
+      },
+      "featured": true,
+      "icon": "fa-solid fa-shield-halved"
+    },
+    {
+      "title": "Memory Lane",
+      "category": {
+        "en": "Personal Memory Journal",
+        "tr": "Kişisel Anı Defteri"
+      },
+      "description": {
+        "en": "An Android app and Spring Boot REST API for recording memories with photos, emotions and locations, and browsing them on a timeline, map and calendar. In a four-person team, I developed the photo upload and storage flow end to end, and built the mobile app’s networking layer, shared design components and memory calendar.",
+        "tr": "Anıların fotoğraf, duygu ve konum bilgisiyle kaydedildiği; zaman çizelgesi, harita ve takvim üzerinden görüntülendiği bir Android uygulaması ve Spring Boot REST API. Dört kişilik ekipte fotoğraf yükleme ve saklama akışını uçtan uca geliştirdim; mobil uygulamanın ağ katmanını, ortak tasarım bileşenlerini ve anı takvimini hazırladım."
+      },
+      "tech": [
+        "Java",
+        "Spring Boot",
+        "PostgreSQL",
+        "Flyway",
+        "Testcontainers",
+        "Android"
+      ],
+      "github": "https://github.com/aysenurkendirci/memory-lane",
+      "context": {
+        "en": "Team Project",
+        "tr": "Ekip Projesi"
+      },
+      "featured": true,
+      "icon": "fa-solid fa-book-open"
     },
     {
       "title": "EcoGrab",
@@ -451,8 +631,8 @@
         "tr": "Fazla Gıda Pazaryeri"
       },
       "description": {
-        "en": "A marketplace that helps restaurants and cafés reduce food waste by selling surplus food at a discount. I developed REST APIs in a layered ASP.NET Core backend with JWT authentication, role-based authorization for customers and sellers, and order, reservation and stock workflows, and integrated the Flutter app.",
-        "tr": "Restoran ve kafelerin fazla gıdalarını indirimli satarak israfı azaltmasına yardımcı olan bir pazaryeri. Katmanlı ASP.NET Core backend’inde JWT kimlik doğrulama, müşteri ve satıcılar için rol tabanlı yetkilendirme ile sipariş, rezervasyon ve stok akışlarını içeren REST API’ler geliştirdim; Flutter uygulamasının entegrasyonunu yaptım."
+        "en": "A marketplace that helps restaurants and cafés reduce food waste by selling surplus food at a discount. I developed REST APIs in a layered ASP.NET Core backend, covering JWT authentication, role-based authorization and the order, reservation and stock workflows, and worked on the API integration of the Flutter app.",
+        "tr": "Restoran ve kafelerin fazla gıdalarını indirimli fiyatla satışa sunarak israfı azaltmasını sağlayan bir pazaryeri. Katmanlı ASP.NET Core backend’inde JWT kimlik doğrulama, rol tabanlı yetkilendirme ile sipariş, rezervasyon ve stok akışlarını kapsayan REST API’ler geliştirdim; Flutter uygulamasının API entegrasyonunda görev aldım."
       },
       "tech": [
         "ASP.NET Core (.NET 9)",
@@ -476,8 +656,8 @@
         "tr": "Yapay Zekâ Destekli Film Keşfi"
       },
       "description": {
-        "en": "An iOS app that turns users’ mood or taste into personalized movie suggestions. I designed the MVVM architecture and a modular Moya/Alamofire networking layer, built the recommendation chat with OpenAI Function Calling over the TMDB API, and integrated Firebase Auth, Firestore and Remote Config.",
-        "tr": "Kullanıcının ruh hâlini veya zevkini kişiselleştirilmiş film önerilerine dönüştüren bir iOS uygulaması. MVVM mimarisini ve modüler Moya/Alamofire ağ katmanını tasarladım; TMDB API üzerinde OpenAI Function Calling ile öneri sohbetini geliştirdim ve Firebase Auth, Firestore ile Remote Config entegrasyonlarını yaptım."
+        "en": "An iOS app that offers personalized movie recommendations based on the user’s mood and taste. I designed the MVVM architecture and a modular Moya/Alamofire networking layer, built the recommendation chat with the TMDB API and OpenAI Function Calling, and integrated Firebase Auth, Firestore and Remote Config.",
+        "tr": "Kullanıcının ruh hâline ve zevkine göre kişiselleştirilmiş film önerileri sunan bir iOS uygulaması. MVVM mimarisini ve modüler Moya/Alamofire ağ katmanını tasarladım. TMDB API ve OpenAI Function Calling ile çalışan öneri sohbetini geliştirdim; Firebase Auth, Firestore ve Remote Config entegrasyonlarını gerçekleştirdim."
       },
       "tech": [
         "Swift",
@@ -502,8 +682,8 @@
         "tr": "Kampüs Yönetim Platformu"
       },
       "description": {
-        "en": "A web platform that unifies campus services: academic calendar, cafeteria, events and clubs, internships and the campus map. I developed ASP.NET Core MVC modules end to end with SQL Server and contributed to OpenAI-powered features.",
-        "tr": "Akademik takvim, yemekhane, etkinlik ve kulüpler, staj ilanları ve kampüs haritasını tek bir platformda birleştiren web uygulaması. ASP.NET Core MVC modüllerini SQL Server ile uçtan uca geliştirdim ve OpenAI destekli özelliklere katkı sağladım."
+        "en": "A web application that brings the academic calendar, cafeteria, events and clubs, internship listings and campus map together on one platform. I developed ASP.NET Core MVC modules end to end with SQL Server and contributed to the OpenAI-powered features.",
+        "tr": "Akademik takvim, yemekhane, etkinlik ve kulüpler, staj ilanları ve kampüs haritasını tek platformda birleştiren bir web uygulaması. ASP.NET Core MVC modüllerini SQL Server ile uçtan uca geliştirdim ve OpenAI destekli özelliklere katkı sağladım."
       },
       "tech": [
         "ASP.NET Core MVC",
@@ -523,15 +703,16 @@
       "title": "PettiCare",
       "category": {
         "en": "Pet Care iOS App",
-        "tr": "Evcil Hayvan Bakım Uygulaması"
+        "tr": "Evcil Hayvan Bakımı için iOS Uygulaması"
       },
       "description": {
-        "en": "An iOS app for managing pet profiles and care routines, with reminders and a location-based veterinarian search. Built with SwiftUI and MVVM, using MapKit and CoreLocation for maps and SwiftData for local persistence.",
-        "tr": "Evcil hayvan profillerini ve bakım rutinlerini yönetmeye yarayan; hatırlatıcılar ve konum tabanlı veteriner arama içeren bir iOS uygulaması. SwiftUI ve MVVM ile geliştirildi; harita için MapKit ve CoreLocation, yerel veri için SwiftData kullanıldı."
+        "en": "An iOS app for managing the profiles and care routines of multiple pets. Users can view nearby veterinarians on a map, save favorites and get directions. Built with UIKit and MVVM, using SwiftData for local storage and MapKit and CoreLocation for location features.",
+        "tr": "Birden fazla evcil hayvanın profilini ve bakım rutinlerini yönetmeyi sağlayan bir iOS uygulaması. Yakındaki veterinerler haritada görüntülenebiliyor, favorilere eklenebiliyor ve yol tarifi alınabiliyor. UIKit ve MVVM ile geliştirildi; yerel veri için SwiftData, konum özellikleri için MapKit ve CoreLocation kullanıldı."
       },
       "tech": [
         "Swift",
-        "SwiftUI",
+        "UIKit",
+        "MVVM",
         "SwiftData",
         "MapKit",
         "CoreLocation"
@@ -619,78 +800,90 @@
   },
   "languages": [
     {
-      "en": "Turkish — native",
-      "tr": "Türkçe — ana dil"
+      "en": "Turkish (native)",
+      "tr": "Türkçe (ana dil)"
     },
     {
-      "en": "English — upper-intermediate (B2)",
-      "tr": "İngilizce — orta üstü (B2)"
+      "en": "English (B2, upper-intermediate)",
+      "tr": "İngilizce (B2, orta üstü)"
     },
     {
-      "en": "German — elementary (A2)",
-      "tr": "Almanca — başlangıç (A2)"
+      "en": "German (A2, elementary)",
+      "tr": "Almanca (A2, başlangıç)"
     }
   ],
-  "certificates": [
+  "activities": [
     {
       "name": {
-        "en": "Learning SQL with Applications",
-        "tr": "Uygulamalarla SQL Öğreniyorum"
+        "en": "Young Women Empowered in the Tech Sector",
+        "tr": "Genç Kadınlar Teknoloji Sektöründe Güçleniyor"
       },
-      "issuer": {
-        "en": "BTK Academy",
-        "tr": "BTK Akademi"
-      }
+      "role": {
+        "en": "SistersLab · Mentee",
+        "tr": "SistersLab · Menti"
+      },
+      "icon": "fa-solid fa-seedling",
+      "active": true
     },
     {
       "name": {
-        "en": "C# Projects: Learning by Building Applications",
-        "tr": "C# Projects: Learning by Building Applications"
+        "en": "GDG On Campus Doğuş",
+        "tr": "GDG On Campus Doğuş"
       },
-      "issuer": {
-        "en": "Udemy",
-        "tr": "Udemy"
-      }
+      "role": {
+        "en": "Mobile Team Lead",
+        "tr": "Mobil Takım Lideri"
+      },
+      "icon": "fa-solid fa-users",
+      "active": false
     },
     {
       "name": {
-        "en": "DenizAşırı Online Internship Program",
-        "tr": "DenizAşırı Online Staj Programı"
+        "en": "Womentum 2026",
+        "tr": "Womentum 2026"
       },
-      "issuer": {
-        "en": "DenizBank",
-        "tr": "DenizBank"
-      }
+      "role": {
+        "en": "Enerjisa Üretim",
+        "tr": "Enerjisa Üretim"
+      },
+      "icon": "fa-solid fa-wind",
+      "active": false
     },
     {
       "name": {
-        "en": "GitHub Career Workshop",
-        "tr": "GitHub Kariyer Atölyesi"
+        "en": "Backend Development Bootcamp",
+        "tr": "Backend Development Bootcamp"
       },
-      "issuer": {
-        "en": "Techcareer.net",
-        "tr": "Techcareer.net"
-      }
+      "role": {
+        "en": "Pupilica · Java",
+        "tr": "Pupilica · Java"
+      },
+      "icon": "fa-brands fa-java",
+      "active": false
+    },
+    {
+      "name": {
+        "en": "Garanti BBVA New Generation Career School",
+        "tr": "Garanti BBVA Genç Yeni Nesil Kariyer Okulu"
+      },
+      "role": {
+        "en": "Coderspace",
+        "tr": "Coderspace"
+      },
+      "icon": "fa-solid fa-graduation-cap",
+      "active": false
     },
     {
       "name": {
         "en": "iOS Bootcamp",
         "tr": "iOS Bootcamp"
       },
-      "issuer": {
-        "en": "Kasım Adalan",
-        "tr": "Kasım Adalan"
-      }
-    },
-    {
-      "name": {
-        "en": "SwiftUI Bootcamp",
-        "tr": "SwiftUI Bootcamp"
+      "role": {
+        "en": "Techcareer.net · Kasım Adalan",
+        "tr": "Techcareer.net · Kasım Adalan"
       },
-      "issuer": {
-        "en": "Techcareer.net",
-        "tr": "Techcareer.net"
-      }
+      "icon": "fa-brands fa-apple",
+      "active": false
     }
   ]
 }

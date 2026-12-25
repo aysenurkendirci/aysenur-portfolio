@@ -68,6 +68,19 @@
             el.setAttribute("data-tooltip", lang === "en" ? el.dataset.tooltipEn : el.dataset.tooltipTr);
         });
 
+        document.querySelectorAll("[data-label-en][data-label-tr]").forEach((el) => {
+            el.setAttribute("aria-label", lang === "en" ? el.dataset.labelEn : el.dataset.labelTr);
+        });
+
+        // Sekme başlığı ve düğmelerin üzerine gelince çıkan ipuçları
+        document.querySelectorAll("[data-title-en][data-title-tr]").forEach((el) => {
+            const title = lang === "en" ? el.dataset.titleEn : el.dataset.titleTr;
+            if (el.tagName === "TITLE") document.title = title;
+            else el.title = title;
+        });
+
+        updateThemeLabel();
+
         if (languageToggleButton) {
             const label = languageToggleButton.querySelector(".tool-label");
             if (label) label.textContent = lang === "en" ? "TR" : "EN";
@@ -86,6 +99,15 @@
         return pageBody.classList.contains("light-theme") ? "light-theme" : "dark-theme";
     }
 
+    function updateThemeLabel() {
+        if (!themeToggleButton) return;
+        const dark = currentTheme() === "dark-theme";
+        const text = currentLanguage() === "en"
+            ? (dark ? "Switch to light theme" : "Switch to dark theme")
+            : (dark ? "Açık temaya geç" : "Koyu temaya geç");
+        themeToggleButton.setAttribute("aria-label", text);
+    }
+
     function applyTheme(requested) {
         const theme = pick(requested, THEMES, DEFAULT_THEME);
         pageBody.classList.remove(...THEMES);
@@ -96,10 +118,7 @@
             const label = themeToggleButton.querySelector(".tool-label");
             if (label) label.textContent = theme === "dark-theme" ? "☾" : "☀";
             themeToggleButton.setAttribute("aria-pressed", String(theme === "light-theme"));
-            themeToggleButton.setAttribute(
-                "aria-label",
-                theme === "dark-theme" ? "Açık temaya geç" : "Koyu temaya geç"
-            );
+            updateThemeLabel();
         }
 
         storageSet("portfolio-theme", theme);
@@ -277,6 +296,51 @@
             chip.style.setProperty("--i", String(Math.min(index, 12)));
         });
     });
+
+    // Akan şerit: durdur / devam et düğmesi
+    const flowToggle = document.getElementById("flowToggle");
+    if (flowToggle) {
+        flowToggle.addEventListener("click", () => {
+            const paused = flowToggle.closest(".flow").classList.toggle("is-paused");
+            flowToggle.setAttribute("aria-pressed", String(paused));
+            flowToggle.querySelector("i").className = paused ? "fa-solid fa-play" : "fa-solid fa-pause";
+        });
+    }
+
+    // Akan şerit: parmakla veya fareyle sağa sola çekilir, bırakınca kaldığı yerden akar.
+    // Animasyonun zamanı kaydırılır; böylece liste her iki yönde de kesintisiz döner.
+    const flowWindow = document.querySelector(".flow-window");
+    const flowTrack = document.querySelector(".flow-track");
+    if (flowWindow && flowTrack && flowTrack.getAnimations) {
+        let dragId = null;
+        let lastX = 0;
+
+        flowWindow.addEventListener("pointerdown", (event) => {
+            if (event.button > 0 || dragId !== null || !flowTrack.getAnimations().length) return;
+            dragId = event.pointerId;
+            lastX = event.clientX;
+            flowWindow.setPointerCapture(dragId);
+            flowWindow.classList.add("is-dragging");
+        });
+
+        flowWindow.addEventListener("pointermove", (event) => {
+            const slide = flowTrack.getAnimations()[0];
+            if (event.pointerId !== dragId || !slide) return;
+            const duration = slide.effect.getComputedTiming().duration;
+            const loopWidth = flowTrack.offsetWidth / 2;
+            const next = (slide.currentTime || 0) - ((event.clientX - lastX) / loopWidth) * duration;
+            slide.currentTime = ((next % duration) + duration) % duration;
+            lastX = event.clientX;
+        });
+
+        const endDrag = (event) => {
+            if (event.pointerId !== dragId) return;
+            dragId = null;
+            flowWindow.classList.remove("is-dragging");
+        };
+        // pointercancel: parmak dikey kaydırmaya geçti, sayfa normal kayar
+        ["pointerup", "pointercancel", "lostpointercapture"].forEach((name) => flowWindow.addEventListener(name, endDrag));
+    }
 
     const revealTargets = document.querySelectorAll(".rise, .thread-entry, [data-thread]");
 
